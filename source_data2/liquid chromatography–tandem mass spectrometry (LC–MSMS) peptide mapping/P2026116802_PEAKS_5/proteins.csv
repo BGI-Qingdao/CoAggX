@@ -1,0 +1,2 @@
+Protein Group,Protein ID,Accession,-10lgP,Coverage (%),Coverage (%) T,Coverage (%) C,Coverage (%) G,Area T,Area C,Area G,#Peptides,#Unique,#Spec T,#Spec C,#Spec G,PTM,Avg. Mass,Description
+1,2,protein1|6802-target,1202.53,96,96,93,93,8.83E10,3.56E9,2.89E10,1286,1286,3019,1069,1125,Deamidation (NQ); Oxidation (M),46570,user pasted sequence
