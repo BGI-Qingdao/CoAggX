@@ -1,1 +1,0 @@
-Source data for Figure2f, 3d and Extended Data figure1 of the CoAggX study.
